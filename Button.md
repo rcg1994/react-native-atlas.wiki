@@ -1,6 +1,6 @@
 ### ATButton
 
-**请下载示例APP：atlas-app 进行查看**
+**具体组件效果请下载示例APP进行查看：atlas-app**
 
 文档地址：[https://github.com/rcg1994/react-native-atlas/wiki/Button](https://github.com/rcg1994/react-native-atlas/wiki/Button)
 
