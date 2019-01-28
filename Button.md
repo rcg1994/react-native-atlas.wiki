@@ -2,7 +2,7 @@
 
 **请下载示例APP：atlas-app 进行查看**
 
-文档地址：
+文档地址：[https://github.com/rcg1994/react-native-atlas/wiki/Button](https://github.com/rcg1994/react-native-atlas/wiki/Button)
 
 引入：
 
