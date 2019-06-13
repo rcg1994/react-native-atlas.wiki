@@ -18,7 +18,7 @@ import { ATLoading } from 'react-native-atlas'
 
 #### 不同大小
 
-<img src="https://github.com/rcg1994/light/raw/master/images/atals/loading-01.gif" width="400"/>
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/loading-001.gif" width="400"/>
 
 ```javascript
 import { ATLoading, ATRowView } from "react-native-atlas";
