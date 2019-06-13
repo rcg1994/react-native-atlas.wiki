@@ -36,6 +36,8 @@ import { ATLoading, ATRowView } from "react-native-atlas";
 
 #### 不同颜色
 
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/loading-002.gif" width="400"/>
+
 ```javascript
 import { ATLoading, ATRowView } from "react-native-atlas";
 
@@ -52,6 +54,8 @@ import { ATLoading, ATRowView } from "react-native-atlas";
 
 #### 加载文案
 
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/loading-003.gif" width="400"/>
+
 ```javascript
 import { ATLoading, ATRowView } from "react-native-atlas";
 
@@ -65,6 +69,8 @@ import { ATLoading, ATRowView } from "react-native-atlas";
 ```
 
 #### 自定义图案
+
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/loading-004.gif" width="200"/>
 
 ```javascript
 import { ATLoading, ATSpin, ATRowView } from "react-native-atlas";
