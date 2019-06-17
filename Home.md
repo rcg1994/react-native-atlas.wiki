@@ -32,3 +32,6 @@ npm i react-native-atlas --save
 
 [ModalLoading](https://github.com/rcg1994/react-native-atlas/wiki/ModalLoading)
 
+[ModalMessage](https://github.com/rcg1994/react-native-atlas/wiki/ModalMessage)
+
+[ModalSelect](https://github.com/rcg1994/react-native-atlas/wiki/ModalSelect)
