@@ -37,3 +37,5 @@ npm i react-native-atlas --save
 [ModalMessage/Confirm/Prompt](https://github.com/rcg1994/react-native-atlas/wiki/ModalMessage-Confirm-Prompt)
 
 [ModalSelect](https://github.com/rcg1994/react-native-atlas/wiki/ModalSelect)
+
+[ModalCreate](https://github.com/rcg1994/react-native-atlas/wiki/ModalCreate)
