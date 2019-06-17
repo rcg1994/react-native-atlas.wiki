@@ -28,6 +28,8 @@ npm i react-native-atlas --save
 
 [FlexLine](https://github.com/rcg1994/react-native-atlas/wiki/FlexLine)
 
+[List](https://github.com/rcg1994/react-native-atlas/wiki/List)
+
 [ModalToast](https://github.com/rcg1994/react-native-atlas/wiki/ModalToast)
 
 [ModalLoading](https://github.com/rcg1994/react-native-atlas/wiki/ModalLoading)
