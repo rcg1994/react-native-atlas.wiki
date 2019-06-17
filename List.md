@@ -2,7 +2,7 @@
 
 **具体组件效果请下载示例APP进行查看：atlas-app**
 
-文档地址：[https://github.com/rcg1994/react-native-atlas/wiki/FlexLine](https://github.com/rcg1994/react-native-atlas/wiki/List)
+文档地址：[https://github.com/rcg1994/react-native-atlas/wiki/List](https://github.com/rcg1994/react-native-atlas/wiki/List)
 
 引入：
 
