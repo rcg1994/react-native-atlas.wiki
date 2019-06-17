@@ -11,7 +11,7 @@
 ---
 [ModalLoading](https://github.com/rcg1994/react-native-atlas/wiki/ModalLoading)
 ---
-[ModalMessage](https://github.com/rcg1994/react-native-atlas/wiki/ModalMessage)
+[ModalMessage/Confirm/Prompt](https://github.com/rcg1994/react-native-atlas/wiki/ModalMessage-Confirm-Prompt)
 ---
 [ModalSelect](https://github.com/rcg1994/react-native-atlas/wiki/ModalSelect)
 ---
