@@ -30,3 +30,5 @@ npm i react-native-atlas --save
 
 [ModalToast](https://github.com/rcg1994/react-native-atlas/wiki/ModalToast)
 
+[ModalLoading](https://github.com/rcg1994/react-native-atlas/wiki/ModalLoading)
+
