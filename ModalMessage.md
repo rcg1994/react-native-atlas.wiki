@@ -157,6 +157,38 @@ import { ATButton, ATModalMessage } from "react-native-atlas";
 
 ```
 
+#### 对话弹窗
+
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/modal-prompt.gif" width="400"/>
+
+```javascript
+import { ATButton, ATModalPrompt } from "react-native-atlas";
+
+<ATButton
+  ghost
+  type="success"
+  style={AppStyles.mt10}
+  onPress={() =>
+    ATModalPrompt({
+      autoFocus: true,
+      title: '请输入您的手机号',
+      label: '手机号',
+      width: 300,
+      onOk: (v) => {
+        ATModalMessage({
+          title: '提示',
+          content: `输入的内容为：${v}`,
+          okText: '关闭',
+          duration: 3000
+        })
+      }
+    })
+  }
+>
+    对话框
+</ATButton>
+```
+
 ### API
 
 #### ATModalMessage (ATModal.message)
@@ -192,3 +224,11 @@ import { ATButton, ATModalMessage } from "react-native-atlas";
 | buttons.color | 自定义按钮颜色     |  string         | `null`  |
 | buttons.onPress | 自定义按钮点击事件     |  function         | `null`  |
 
+#### ATModalPrompt (ATModal.prompt)
+
+##### 继承自 ATModalConfirm
+
+| 属性  | 说明         | 类型           | 默认值  |
+| ----- | ------------ | -------------- | ------- |
+| autoFocus | 自动聚焦     |  boolean         | `false`  |
+| label | 输入框标签     |  string         | `null`  |
