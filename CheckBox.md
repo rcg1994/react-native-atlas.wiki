@@ -18,7 +18,7 @@ import { ATCheckBox } from 'react-native-atlas'
 
 #### 不同状态
 
-<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkbox-01.png" width="400"/>
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkBox-01.png" width="400"/>
 
 ```javascript
 import { ATRowView, ATCheckBox } from "react-native-atlas";
@@ -50,7 +50,7 @@ import { ATRowView, ATCheckBox } from "react-native-atlas";
 
 #### 不同颜色
 
-<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkbox-02.png" width="400"/>
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkBox-02.png" width="400"/>
 
 ```javascript
 import { ATRowView, ATCheckBox } from "react-native-atlas";
@@ -78,7 +78,7 @@ import { ATRowView, ATCheckBox } from "react-native-atlas";
 
 #### 描述位置
 
-<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkbox-03.png" width="400"/>
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkBox-03.png" width="400"/>
 
 ```javascript
 import { ATRowView, ATCheckBox } from "react-native-atlas";
@@ -97,7 +97,7 @@ import { ATRowView, ATCheckBox } from "react-native-atlas";
 
 #### 响应事件
 
-<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkbox-04.gif" width="400"/>
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkBox-04.gif" width="400"/>
 
 ```javascript
 import { ATRowView, ATCheckBox } from "react-native-atlas";
@@ -114,7 +114,7 @@ import { ATRowView, ATCheckBox } from "react-native-atlas";
 
 #### 多选框组
 
-<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkbox-05.gif" width="400"/>
+<img src="https://github.com/rcg1994/light/raw/master/images/atals/checkBox-05.gif" width="400"/>
 
 ```javascript
 import { ATRowView, ATCheckBoxGroup } from "react-native-atlas";
