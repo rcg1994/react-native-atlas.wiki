@@ -23,3 +23,5 @@
 ---
 [Input](https://github.com/rcg1994/react-native-atlas/wiki/Input)
 ---
+[CheckBox](https://github.com/rcg1994/react-native-atlas/wiki/CheckBox)
+---
