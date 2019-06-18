@@ -48,3 +48,5 @@ npm i react-native-atlas --save
 
 [CheckBox](https://github.com/rcg1994/react-native-atlas/wiki/CheckBox)
 
+[Radio](https://github.com/rcg1994/react-native-atlas/wiki/Radio)
+
