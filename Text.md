@@ -54,7 +54,7 @@ import { ATText } from "react-native-atlas";
 
 ### API
 
-#### ATIconButton
+#### ATText
 
 | 属性     | 说明                               | 类型 | 默认值 |
 | -------- | ---------------------------------- | ---- | ------ |
