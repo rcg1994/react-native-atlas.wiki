@@ -43,3 +43,5 @@ npm i react-native-atlas --save
 [ModalSelect](https://github.com/rcg1994/react-native-atlas/wiki/ModalSelect)
 
 [ModalCreate](https://github.com/rcg1994/react-native-atlas/wiki/ModalCreate)
+
+[Input](https://github.com/rcg1994/react-native-atlas/wiki/Input)
