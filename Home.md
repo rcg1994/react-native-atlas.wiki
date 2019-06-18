@@ -22,6 +22,8 @@ npm i react-native-atlas --save
 
 组件库文档：
 
+[Text](https://github.com/rcg1994/react-native-atlas/wiki/Text)
+
 [Button](https://github.com/rcg1994/react-native-atlas/wiki/Button)
 
 [Loading](https://github.com/rcg1994/react-native-atlas/wiki/Loading)
